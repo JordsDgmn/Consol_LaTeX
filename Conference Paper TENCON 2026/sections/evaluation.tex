@@ -1,0 +1,33 @@
+\section{Evaluation Design}
+\label{sec:evaluation}
+
+\subsection{Scoring Accuracy Assessment (n=5)}
+
+Five participants completed structured learning tasks in Consol and generated notes on specified topics. Their notes were automatically scored by the SimCSE system. To validate scoring accuracy, we employed a secondary evaluation:
+
+\begin{enumerate}
+    \item Each participant's note was independently rated by one expert evaluator on semantic alignment to reference materials using the same [0,100] scale
+    \item The expert rating was used to produce a ground truth score
+    \item Agreement between SimCSE and expert ratings was quantified using mean absolute deviation
+\end{enumerate}
+
+This approach allows us to assess whether the automated system's scoring aligns with expert human judgment, within the constraints of our pilot sample.
+
+\subsection{Usability Evaluation (n=7)}
+
+Seven independent participants interacted with Consol's full interface, including viewing scores, receiving feedback, and navigating to reference materials. Usability was assessed through:
+
+\begin{itemize}
+    \item \textbf{System Usability Scale (SUS)}: Standard 10-item questionnaire yielding usability scores from 0--100. Scores above 68 indicate acceptable usability in user research literature.
+    \item \textbf{Supplemental questionnaire items}: Additional Likert-scale questions assessing feature importance, perceived effectiveness, likelihood of adoption, and open-ended feedback on system strengths and barriers to use
+\end{itemize}
+
+Participants interacted with Consol through a four-stage workflow: (1) creating notes during recall sessions, (2) receiving automatic SimCSE-based scoring, (3) viewing system-generated feedback categorized as Excellent/Good/Fair, and (4) accessing reference materials to compare against their notes. This workflow was designed to measure both system usability and accuracy validation in a single integrated experience.
+
+\subsection{Study Duration}
+
+All evaluation activities occurred over a concentrated three-day period. This timeframe was chosen to enable rapid iteration on feedback but also represents a significant limitation, as it does not capture longer-term learning outcomes or sustained system engagement patterns.
+
+\subsection{Ethical Considerations}
+
+The study was conducted with institutional approval. Participants provided informed consent and were informed that their data would be used for system evaluation. All participant data was stored securely and anonymized in analysis outputs.

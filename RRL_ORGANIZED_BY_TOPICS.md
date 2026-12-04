@@ -3,11 +3,14 @@
 ## 📊 **SEMANTIC SIMILARITY & AI SCORING**
 *Core Consol Feature: SimCSE-based similarity analysis, 0-3 star rating system*
 
-**RRLs Available (4):**
+**RRLs Available (7):**
 - **Gao et al. (2021)** - SimCSE: Simple contrastive learning of sentence embeddings
 - **Devlin et al. (2019)** - BERT: Pre-training of deep bidirectional transformers for language understanding  
 - **Corley et al. (2005)** - Text semantic similarity, with applications
 - **Sachs (1967)** - Recognition memory for syntactic and semantic aspects of connected discourse
+- **Church (2017)** - Word2Vec: Natural language engineering foundations
+- **Mikolov et al. (2013)** - Efficient estimation of word representations in vector space
+- **Jatnika et al. (2019)** - Word2Vec model analysis for semantic similarities in English words
 
 **🚨 MISSING RRLS NEEDED:**
 - **Similarity threshold validation:** How to justify 30%, 60%, 81% cutoffs in educational contexts
@@ -47,9 +50,10 @@
 *Core Consol Feature: Star rating system, mastery levels, performance analytics*
 *Note: Terminology updated per professor feedback - NO "gamification" language*
 
-**RRLs Available (2):**
+**RRLs Available (3):**
 - **Deterding et al. (2011)** - From game design elements to gamefulness *(Frame as progress tracking systems)*
 - **Gaston & Cooper (2017)** - To three or not to three: Improving human computation game onboarding with a three-star system *(Focus on star rating effectiveness)*
+- **Partl et al. (2010)** - Star plots: A literature survey *(Radar chart visualization for multi-dimensional performance assessment)*
 
 **🚨 MISSING RRLS NEEDED:**
 - **Educational progress tracking effectiveness:** Research on achievement systems in learning contexts  
@@ -110,10 +114,10 @@
 
 | **Topic/Feature** | **RRLs Available** | **Key Citations** | **Coverage Quality** | **Critical Gaps** |
 |------------------|-------------------|-------------------|---------------------|-------------------|
-| **Semantic Similarity & AI Scoring** | 4 | Gao (2021), Devlin (2019), Corley (2005), Sachs (1967) | ★★☆ Good | Threshold validation, fairness testing |
+| **Semantic Similarity & AI Scoring** | 7 | Gao (2021), Devlin (2019), Corley (2005), Sachs (1967), Church (2017), Mikolov (2013), Jatnika (2019) | ★★★ Excellent | Threshold validation, fairness testing |
 | **Retrieval Practice & Active Recall** | 3 | Karpicke & Roediger (2008), Klemm (2012), Naim (2020) | ★★★ Excellent | Digital implementation specifics |
 | **Digital Learning Platforms** | 2 | Baars (2022), Stojanovic (2020) | ★★☆ Good | Web platform design, UI/UX research |
-| **Progress Tracking & Performance Feedback** | 2 | Deterding (2011), Gaston & Cooper (2017) | ★☆☆ Weak | Achievement system effectiveness |
+| **Progress Tracking & Performance Feedback** | 3 | Deterding (2011), Gaston & Cooper (2017), Partl (2010) | ★★☆ Good | Achievement system effectiveness |
 | **Learning Analytics & Assessment** | 0 | *None* | ☆☆☆ Critical Gap | All aspects missing |
 | **Modern Web Technologies** | 0 | *None* | ☆☆☆ Critical Gap | Framework performance studies |
 | **Partially Connected Studies** | 4 | Rashid (2006), Tran (2022), Mishra (2023), Viscu (2024) | ★☆☆ Needs Work | Stronger feature connections |
@@ -140,10 +144,10 @@
 ---
 
 ## 📊 **CURRENT STATUS SUMMARY**
-- **Total RRLs:** 15 references
-- **Well-covered topics:** 2/6 major areas (33%)
+- **Total RRLs:** 19 references
+- **Well-covered topics:** 3/6 major areas (50%)
 - **Critical gaps:** 2/6 major areas need complete coverage (33%)
 - **Weak connections:** 4 studies need stronger ties to Consol features
-- **Target expansion:** Need 15-20 additional RRLs for comprehensive coverage
+- **Target expansion:** Need 10-15 additional RRLs for comprehensive coverage
 
 **Next Action Required:** Focus on Learning Analytics and Similarity Threshold validation research as highest priorities.

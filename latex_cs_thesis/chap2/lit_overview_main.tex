@@ -116,30 +116,6 @@ Stojanovic, Grund, and Fries (2020) demonstrate that app-based habit building sy
 Their research establishes that mobile learning applications achieve maximum effectiveness when integrated seamlessly into daily routines while providing meaningful learning experiences, enabling frequent, brief sessions that accumulate into substantial educational progress while supporting spaced learning principles that optimize memory retention.
 
 
-{\color{maroon}
-\section{Natural Language Processing for Semantic Similarity}
-
-Semantic similarity measurement represents a fundamental challenge in natural language processing, where the goal is to quantify the degree of meaning correspondence between textual units. This capability serves as the foundation for automated assessment systems that must evaluate student responses based on conceptual understanding rather than superficial text matching.
-
-\subsection{Evolution of Semantic Similarity Approaches}
-
-Corley, Csomai, and Mihalcea (2005) establish the theoretical foundations for computational semantic similarity measurement, demonstrating that semantic relationships can be quantified through lexical analysis, semantic networks, and corpus-based statistical approaches. Their work identifies critical limitations in traditional approaches that rely primarily on lexical overlap, which fails to capture semantic relationships between synonymous expressions and conceptually equivalent phrasings.
-
-The evolution from lexical to semantic approaches represents a fundamental shift in natural language understanding, where surface-level text matching gives way to meaning-based comparison. Corley et al. demonstrate that semantic similarity measurement must account for paraphrasing, conceptual equivalence, and contextual meaning variation to provide educationally meaningful assessment capabilities.
-
-\subsection{Transformer Architecture and Contextualized Embeddings}
-
-Devlin et al. (2019) introduce BERT (Bidirectional Encoder Representations from Transformers), establishing the theoretical and practical foundations for contextualized language understanding. BERT's bidirectional training enables the model to consider both left and right context when generating word representations, addressing fundamental limitations of previous approaches that processed text unidirectionally.
-
-The BERT architecture employs attention mechanisms that enable the model to selectively focus on relevant contextual information when generating representations. This attention-based approach proves particularly valuable for educational applications where word meaning depends critically on surrounding context. The model's ability to capture syntactic and semantic relationships through self-supervised learning eliminates the need for labeled similarity datasets while providing robust performance across diverse domains.
-
-\subsection{Contrastive Learning for Sentence Embeddings}
-
-Gao, Yao, and Chen (2021) address critical limitations in applying pre-trained language models to sentence similarity tasks through Simple Contrastive learning of Sentence Embeddings (SimCSE). Their research reveals that standard BERT embeddings suffer from anisotropic distribution problems where sentence representations cluster in narrow regions of the vector space, artificially inflating similarity scores regardless of actual semantic relationships.
-
-SimCSE solves this fundamental problem through contrastive learning that encourages semantically similar sentences to have similar embeddings while pushing dissimilar sentences apart. The key innovation involves using dropout as a data augmentation mechanism, where the same sentence processed with different dropout masks serves as positive pairs for contrastive training. This approach proves particularly valuable for educational applications where assessment systems must distinguish between genuine semantic similarity and superficial text overlap.
-}
-
 
 \section{Progress Tracking and Gamification in Educational Technology}
 
@@ -184,6 +160,32 @@ Jatnika, Bijaksana, and Suryani (2019) provide empirical validation of Word2Vec'
 \subsection{Text Semantic Similarity}
 
 Corley et al. (2005) provided foundational insights into computational methods for evaluating semantic similarity, focusing on techniques that measure the closeness of meaning between texts.
+
+
+{\color{maroon}
+% \section{Natural Language Processing for Semantic Similarity}
+
+% Semantic similarity measurement represents a fundamental challenge in natural language processing, where the goal is to quantify the degree of meaning correspondence between textual units. This capability serves as the foundation for automated assessment systems that must evaluate student responses based on conceptual understanding rather than superficial text matching.
+
+\subsection{Evolution of Semantic Similarity Approaches}
+
+Corley, Csomai, and Mihalcea (2005) establish the theoretical foundations for computational semantic similarity measurement, demonstrating that semantic relationships can be quantified through lexical analysis, semantic networks, and corpus-based statistical approaches. Their work identifies critical limitations in traditional approaches that rely primarily on lexical overlap, which fails to capture semantic relationships between synonymous expressions and conceptually equivalent phrasings.
+
+The evolution from lexical to semantic approaches represents a fundamental shift in natural language understanding, where surface-level text matching gives way to meaning-based comparison. Corley et al. demonstrate that semantic similarity measurement must account for paraphrasing, conceptual equivalence, and contextual meaning variation to provide educationally meaningful assessment capabilities.
+
+\subsection{Transformer Architecture and Contextualized Embeddings}
+
+Devlin et al. (2019) introduce BERT (Bidirectional Encoder Representations from Transformers), establishing the theoretical and practical foundations for contextualized language understanding. BERT's bidirectional training enables the model to consider both left and right context when generating word representations, addressing fundamental limitations of previous approaches that processed text unidirectionally.
+
+The BERT architecture employs attention mechanisms that enable the model to selectively focus on relevant contextual information when generating representations. This attention-based approach proves particularly valuable for educational applications where word meaning depends critically on surrounding context. The model's ability to capture syntactic and semantic relationships through self-supervised learning eliminates the need for labeled similarity datasets while providing robust performance across diverse domains.
+
+\subsection{Contrastive Learning for Sentence Embeddings}
+
+Gao, Yao, and Chen (2021) address critical limitations in applying pre-trained language models to sentence similarity tasks through Simple Contrastive learning of Sentence Embeddings (SimCSE). Their research reveals that standard BERT embeddings suffer from anisotropic distribution problems where sentence representations cluster in narrow regions of the vector space, artificially inflating similarity scores regardless of actual semantic relationships.
+
+SimCSE solves this fundamental problem through contrastive learning that encourages semantically similar sentences to have similar embeddings while pushing dissimilar sentences apart. The key innovation involves using dropout as a data augmentation mechanism, where the same sentence processed with different dropout masks serves as positive pairs for contrastive training. This approach proves particularly valuable for educational applications where assessment systems must distinguish between genuine semantic similarity and superficial text overlap.
+}
+
 
 \subsection{The BERT Framework}
 
@@ -276,6 +278,18 @@ The research reveals important player type considerations, with three-star syste
 The forced reset variant of the three-star system, where players were required to restart levels after exceeding move thresholds, further amplified careful play behaviors. This finding supports the implementation of structured failure states that encourage learning from mistakes rather than allowing progression through suboptimal performance.
 }
 
+\subsubsection{Multi-Dimensional Assessment Visualization}
+
+Partl et al. (2010) provide comprehensive analysis of star plots (also known as radar charts, spider plots, or wheel charts) as visualization methods for representing multivariate data in educational and performance assessment contexts.
+
+{\color{maroon}
+Star plots enable simultaneous visualization of multiple performance dimensions through radial axes arranged around a central point, where each axis represents a distinct variable and ray length indicates the measured value. This visualization method proves particularly effective for educational applications when scales face the same direction; where larger rays represent desirable characteristics and smaller rays indicate areas requiring improvement.
+
+The comparative analysis by Partl et al. reveals that star plots excel at forming distinct shapes for each data item, facilitating rapid visual comparison of performance profiles across multiple assessment dimensions. This shape-based recognition enables learners to quickly identify strengths and weaknesses through pattern recognition rather than numerical analysis, supporting intuitive understanding of multifaceted performance data.
+
+However, the research identifies critical limitations including potential clutter when displaying multiple data items simultaneously, and the sensitivity of perceived area to axis ordering. These constraints suggest that effective implementation requires careful consideration of the number of dimensions displayed and thoughtful arrangement of axes to maintain visual clarity and interpretability in educational feedback systems.
+}
+
 \section{Summary}
 
 The studies reviewed in this chapter highlight key advancements in note-taking strategies, memory processes, NLP, and progress tracking. These insights establish a foundation for the proposed system, integrating effective learning strategies and semantic similarity evaluation to optimize recall and knowledge retention.
@@ -296,7 +310,7 @@ these features into a unified framework.
     \hline
     \textbf{Studies:} & & & & & & & \\[1ex]
     \hline
-    Stojanovic et al., 2020 & \textcolor{red}{\textbf{×}} & \textcolor{red}{\textbf{×}} & \textcolor{red}{\textbf{×}} & \textcolor{red}{\textbf{×}} & \textcolor{red}{\textbf{×}} & \textcolor{green}{\checkmark} & \textcolor{red}{\textbf{×}} \\[1.5ex]
+    Stojanovic et al., 2020 & \textcolor{red}{\textbf{×}} & \textcolor{green}{\checkmark} & \textcolor{red}{\textbf{×}} & \textcolor{red}{\textbf{×}} & \textcolor{green}{\checkmark} & \textcolor{green}{\checkmark} & \textcolor{red}{\textbf{×}} \\[1.5ex]
     \hline
     Tran et al., 2020 & \textcolor{red}{\textbf{×}} & \textcolor{green}{\checkmark} & \textcolor{green}{\checkmark} & \textcolor{red}{\textbf{×}} & \textcolor{green}{\checkmark} & \textcolor{green}{\checkmark} & \textcolor{red}{\textbf{×}} \\[1.5ex]
     \hline

@@ -1,0 +1,18 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Token Constraints: Primary Finding}
+
+Our core finding: BERT's 512-token limit represents a real-world deployment barrier. Though 8\% of pilot notes exceeded limits, this percentage scales with longer assessments and lecture notes. Mitigation strategies: (1) hierarchical scoring applying SimCSE to sections, (2) alternative models (Longformer, extended-context LLMs), (3) user guidance for concise notes.
+
+\subsection{Accuracy and Usability Results}
+
+Semantic similarity achieved strong alignment with expert ratings (MAD=9.54, $p<0.001$, d=1.24). Deterministic inference ensures consistent re-scoring of identical notes, eliminating run-to-run variability. System Usability Score of 87.5 indicates excellent user acceptance and interface effectiveness. Qualitative feedback: 100\% appreciated feedback, 85.7\% indicated adoption intent, validating semantic understanding as a pedagogically sound approach.
+
+\subsection{Pilot Study Framing}
+
+These are intentional pilot findings within a feasibility phase. In HCI research, small samples (n=5-7) suffice to identify barriers and test interface viability. Observed effect size (d=1.24) suggests n=35 needed for confirmatory studies. Results are hypothesis-generating: they validate feasibility and highlight token constraints as priority for future research.
+
+\subsection{Limitations}
+
+Sample size (n=5, n=7), 3-day duration, and single-domain focus limit generalization. Token constraint quantification (8\%) based on 12 notes; larger studies may reveal higher truncation rates. The effect size (d=1.24) and $p$-value ($p<0.001$) are computed across 75 instances clustered within 5 participants; without modeling this clustering, both should be regarded as upper bounds and interpreted conservatively. Despite boundaries, findings provide actionable insights for practitioners considering semantic assessment deployment.

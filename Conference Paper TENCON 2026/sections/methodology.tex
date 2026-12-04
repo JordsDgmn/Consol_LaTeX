@@ -1,0 +1,50 @@
+\section{Methodology}
+\label{sec:methodology}
+
+\subsection{System Architecture}
+
+Consol is built on a modern web-based architecture combining Next.js frontend, PostgreSQL database, and a Python-based semantic similarity service, as seen on Fig.~\ref{fig:architecture}. The core semantic similarity engine integrates SimCSE (Simple Contrastive Learning of Sentence Embeddings)~\cite{gao2021simcse} with a BERT-base-uncased model (refer to Fig.~\ref{fig:simcse}) to compute semantic similarity between student-generated notes and reference materials.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=3.2in]{images/conference-1-system-architecture}
+\caption{Consol system architecture: Next.js frontend (React 19), Node.js API gateway, Python SimCSE+PyTorch AI engine, and PostgreSQL database for semantic similarity assessment.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Semantic Similarity Scoring}
+
+The SimCSE model generates 768-dimensional embeddings for text passages. Similarity is computed using cosine distance between student note embeddings and reference material embeddings. Scores are normalized to a [0,100] range and mapped to three feedback tiers:
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=3.2in]{images/conference-2-semantic-similarity}
+\caption{SimCSE processing pipeline: tokenization with attention masking, BERT model forward pass with positional encoding, embedding extraction via CLS token selection, cosine similarity computation, and three-tier scoring thresholds.}
+\label{fig:simcse}
+\end{figure}
+
+\begin{itemize}
+    \item \textbf{Excellent} (score $\geq 81$): High semantic alignment with reference material
+    \item \textbf{Good} ($60 \leq$ score $< 81$): Moderate semantic alignment; content includes relevant concepts
+    \item \textbf{Fair} ($30 \leq$ score $< 60$): Low semantic alignment; substantial content gaps detected
+\end{itemize}
+
+The three-tier system balances granularity with simplicity, suitable for providing timely feedback during learning sessions.
+
+\subsection{Token Context Constraint}
+
+A critical limitation of BERT-base-uncased is its maximum input sequence length of 512 tokens. This constraint typically translates to approximately 2,000--3,000 characters of input text. Our implementation truncates notes exceeding this limit to the first 512 tokens. While this preserves the primary content for typical student notes, extensive notes may experience truncation artifacts. We use the supervised SimCSE checkpoint (sup-simcse-bert-base-uncased) for embeddings; cosine similarity in $[-1,1]$ is linearly rescaled to $[0,100]$.
+
+\subsection{Study Design}
+
+We conducted a three-day pilot study with two participant groups:
+\begin{itemize}
+    \item \textbf{Scoring Validation (n=5)}: Junior to senior high school students completed structured learning tasks on five biology/science topics over three days. Participants generated notes during five-minute Google Docs recall sessions, which were automatically scored by SimCSE and compared against teacher assessment baselines.
+    \item \textbf{Usability Evaluation (n=7)}: Diverse participants (high school students, college students, and working professionals) interacted with the full Consol interface and completed a System Usability Scale questionnaire via Google Forms, supplemented with qualitative feedback.
+\end{itemize}
+
+Participants were recruited from diverse educational and professional backgrounds. All assessments were conducted via web-based platforms (Google Forms for questionnaires, Google Docs for note-taking sessions).
+
+\subsection{Study Design: Pilot Framing}
+
+This pilot study intentionally uses small samples (n=5, n=7) for feasibility evaluation, following HCI precedent. Observed effect sizes (d=1.24) suggest n=35 would be needed for confirmatory studies at 80\% power, guiding future research scaling.

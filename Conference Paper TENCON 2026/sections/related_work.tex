@@ -1,0 +1,22 @@
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Semantic Similarity and NLP}
+
+Pre-trained language models have revolutionized NLP by capturing semantic relationships in text. BERT~\cite{devlin2018bert}, introduced by Devlin et al., learns bidirectional contextual representations that enable downstream tasks like similarity matching. More recent approaches like SimCSE~\cite{gao2021simcse} improve semantic similarity through contrastive learning, achieving state-of-the-art performance on semantic textual similarity benchmarks.
+
+These models have been applied extensively in information retrieval, question-answering, and document clustering, with semantic similarity particularly relevant to educational text assessment~\cite{corley2005}. However, their application to educational assessment remains underexplored, particularly in domains with domain-specific terminology and varied writing styles.
+
+\subsection{Retrieval Practice and Learning Theory}
+
+Retrieval practice, defined as requiring students to recall information from memory, is a well-established learning principle. Extensive research demonstrates that low-stakes retrieval practice significantly improves long-term retention~\cite{karpicke2008retrieval}. Note-taking serves a dual role: facilitating encoding through the act of writing and supporting subsequent retrieval practice when notes are reviewed.
+
+Automated assessment of student notes could scaffold retrieval practice by providing immediate feedback on note quality and completeness, thereby enhancing the pedagogical benefits of this learning activity.
+
+\subsection{Gamification in Educational Technology}
+
+Gamification (the application of game dynamics to non-game contexts) has shown promise in educational technology for increasing engagement~\cite{deterding2011gamification}. Elements such as immediate feedback, progress indicators, and achievement systems can motivate learners. The three-tier feedback system in Consol (Excellent/Good/Fair) provides a game-like scoring mechanism that could enhance user engagement during learning.
+
+\subsection{Gap and Contribution}
+
+While semantic similarity and gamification have individually been explored in educational contexts, their integration into a practical assessment system remains novel. This work bridges that gap by implementing SimCSE-based scoring in a live learning platform and collecting preliminary empirical evidence about its feasibility and usability in a real educational setting. Our findings provide a foundation for larger-scale investigations of semantic similarity in educational assessment.

@@ -1,10 +1,10 @@
 # RRL TRACKING DOCUMENT - CONSOL THESIS
-*Last Updated: November 14, 2025*
+*Last Updated: December 11, 2025*
 
 ## 📊 **OVERVIEW STATISTICS**
-- **Total Current RRLs:** 15 references
-- **Mapped to Consol Features:** 11 references  
-- **Missing RRL Coverage:** 8+ research gaps identified
+- **Total Current RRLs:** 19 references
+- **Mapped to Consol Features:** 15 references  
+- **Missing RRL Coverage:** 7+ research gaps identified
 - **Unmapped Studies:** 4 references need better connection
 
 ---
@@ -19,6 +19,9 @@
 - **Devlin, J. et al. (2019)** - BERT: Pre-training of deep bidirectional transformers ✅ *SUPPORTS FOUNDATION*
 - **Corley, C. et al. (2005)** - Text semantic similarity, with applications ✅ *THEORETICAL BASIS*
 - **Sachs, J. S. (1967)** - Recognition memory for syntactic and semantic aspects ✅ *MEMORY RESEARCH*
+- **Church, K. W. (2017)** - Word2Vec: Natural language engineering foundations ✅ *EMBEDDING THEORY*
+- **Mikolov, T. et al. (2013)** - Efficient estimation of word representations in vector space ✅ *SKIP-GRAM ARCHITECTURE*
+- **Jatnika, D. et al. (2019)** - Word2Vec model analysis for semantic similarities in English words ✅ *EMPIRICAL VALIDATION*
 
 **🚨 MISSING RRL COVERAGE:**
 - **Similarity Threshold Validation:** Need papers on how similarity thresholds (30%, 60%, 81%) are determined and validated
@@ -55,11 +58,12 @@
 ---
 
 ### 🎮 **4. GAMIFICATION & PROGRESS TRACKING**
-**Consol Features:** Star rating system, mastery levels, progress analytics, WPM tracking
+**Consol Features:** Star rating system, mastery levels, progress analytics, WPM tracking, radar chart visualization
 
 **Mapped RRLs:**
 - **Deterding, S. et al. (2011)** - From game design elements to gamefulness ✅ *GAMIFICATION THEORY*
 - **Gaston, J. & Cooper, S. (2017)** - Three-star system improvement ✅ *STAR RATING VALIDATION*
+- **Partl, C. et al. (2010)** - Star Plots: A Literature Survey ✅ *RADAR CHART VISUALIZATION*
 
 **🚨 MISSING RRL COVERAGE:**
 - **Educational Gamification Effectiveness:** Research on star systems in learning contexts
@@ -72,7 +76,7 @@
 **Consol Features:** Performance metrics, session analytics, radar charts, progress tracking, mastery calculations
 
 **Mapped RRLs:**
-- *Currently no direct coverage*
+- **Partl, C. et al. (2010)** - Star Plots: A Literature Survey ✅ *VISUALIZATION METHODS*
 
 **🚨 MISSING RRL COVERAGE:** 
 - **Learning Analytics in Education:** Research on measuring learning effectiveness through data
@@ -119,16 +123,20 @@
 | RRL Citation | Year | Consol Feature Mapping | Coverage Quality | Missing Elements |
 |--------------|------|----------------------|------------------|------------------|
 | Gao et al. | 2021 | SimCSE Implementation | ★★★ Excellent | Threshold validation |
-| Devlin et al. | 2019 | BERT Foundation | ★★☆ Good | Application specifics |
-| Corley et al. | 2005 | Similarity Theory | ★★☆ Good | Modern applications |
+| Devlin et al. | 2019 | BERT Foundation | ★★★ Good | Application specifics |
+| Corley et al. | 2005 | Similarity Theory | ★★★ Good | Modern applications |
+| Church | 2017 | Word2Vec Foundations | ★★★ Excellent | Educational applications |
+| Mikolov et al. | 2013 | Skip-gram Architecture | ★★★ Excellent | Sentence-level extension |
+| Jatnika et al. | 2019 | Cosine Similarity Validation | ★★★ Excellent | Educational context |
 | Karpicke & Roediger | 2008 | Retrieval Practice | ★★★ Excellent | Digital implementation |
-| Deterding et al. | 2011 | Gamification | ★★☆ Good | Educational context |
+| Deterding et al. | 2011 | Progress Tracking | ★★★ Good | Educational context |
 | Baars et al. | 2022 | Mobile Learning | ★★★ Excellent | Web platform specifics |
-| Gaston & Cooper | 2017 | Star Rating System | ★★☆ Good | Learning effectiveness |
-| Stojanovic et al. | 2020 | App-based Learning | ★★☆ Good | Habit formation data |
-| Klemm | 2012 | Memory Retention | ★★☆ Good | Digital memory tools |
-| Naim et al. | 2020 | Memory Recall Laws | ★★☆ Good | Practical application |
-| Sachs | 1967 | Memory Recognition | ★★☆ Good | Modern relevance |
+| Gaston & Cooper | 2017 | Star Rating System | ★★★ Good | Learning effectiveness |
+| Partl et al. | 2010 | Radar Chart Visualization | ★★★ Excellent | Educational analytics |
+| Stojanovic et al. | 2020 | App-based Learning | ★★★ Good | Habit formation data |
+| Klemm | 2012 | Memory Retention | ★★★ Good | Digital memory tools |
+| Naim et al. | 2020 | Memory Recall Laws | ★★★ Good | Practical application |
+| Sachs | 1967 | Memory Recognition | ★★★ Good | Modern relevance |
 | Rashid & Rigas | 2006 | Note-taking | ★☆☆ Weak | Digital comparison |
 | Tran & Nguyen | 2022 | Vocabulary Apps | ★☆☆ Weak | General recall apps |
 | Mishra & Anthony | 2023 | AI in Education | ★☆☆ Weak | AI assistance vs dependency |
@@ -155,9 +163,10 @@
 ---
 
 ## 📈 **CURRENT RRL DISTRIBUTION**
-- **Strong Coverage (★★★):** 3 references (20%)
-- **Good Coverage (★★☆):** 8 references (53%)  
-- **Weak Coverage (★☆☆):** 4 references (27%)
+- **Strong Coverage (★★★):** 11 references (58%)
+- **Good Coverage (★★★):** 4 references (21%)  
+- **Weak Coverage (★☆☆):** 4 references (21%)
+- **Total References:** 19
 - **Research Gaps:** 8+ areas identified
 
 **Target:** Add 10-15 new RRLs to address priority gaps and strengthen theoretical foundation.

@@ -49,6 +49,7 @@
 \usepackage{tikz}           %% Advanced drawing and diagram creation
 \usepackage{pgf}            %% Portable Graphics Format for diagrams
 \usepackage{pdflscape}      %% Landscape orientation for wide diagrams
+\usepackage{pdfpages}       %% Include external PDF documents (RICO form, etc.)
 
 %% TikZ libraries for ERD and system diagrams
 \usetikzlibrary{shapes.geometric, shapes.multipart, arrows.meta, positioning, fit, backgrounds, calc, decorations.pathreplacing}
@@ -116,7 +117,7 @@
 \degree{B.S. in Computer Science}                   % the degree you are reading
                                                     % note the \ after the dot, so not to consider it a fullstop
 \doctype{undergraduate thesis}                      % the type of document (fyp, dissertation, thesis)
-\degreedate{December, 2024}                             % when did you submit -- officially after your corrections !
+\degreedate{December, 2025}                             % when did you submit -- officially after your corrections !
 
 %%\subjectcode{CSC198}                             % the study unit-code (currently not used)
 
@@ -175,17 +176,21 @@
     \input{chap5/results_and_discussion}       % NEWADDITION: Renamed from evaluation to match ClassiFish structure
     \input{chap6/conclusions_main}
     \appendix
-        \input{appA/appendix_a_main}     % System architecture diagrams
         \input{appB/appendix_b_main}     % Code samples and technical details
-        \input{appC/appendix_c_main}     % User interface screenshots 
+        \input{appC/appendix_c_main}     % User interface screenshots
+        
+        \chapter*{Appendix C: RICO Informed Consent Approval Form}
+        \addcontentsline{toc}{chapter}{Appendix C: RICO Informed Consent Approval Form}
+        \includepdf[pages=-,scale=1.0]{../FORM 4B - Informed Consent Review Form- For Consol Thesis Revision.pdf} 
 
 \backmatter
 
-\addcontentsline{toc}{chapter}{References}
-
+\renewcommand{\bibname}{Bibliography}
 \begin{thebibliography}{99}
 
 \bibitem{baars2022exploring} Baars, M., Khare, S., \& Ridderstap, L. (2022). Exploring students' use of a mobile application to support their self-regulated learning processes. \textit{Frontiers in Psychology, 13}, 793002. \url{https://doi.org/10.3389/fpsyg.2022.793002}
+
+\bibitem{church2017word2vec} Church, K. W. (2017). Word2Vec. \textit{Natural Language Engineering, 23}(1), 155–162. \url{https://doi.org/10.1017/S1351324916000334}
 
 \bibitem{corley2005text} Corley, C., Csomai, A., \& Mihalcea, R. (2005). Text semantic similarity, with applications. \textit{Proceedings of the 20th National Conference on Artificial Intelligence (AAAI-05)}.
 
@@ -197,13 +202,19 @@
 
 \bibitem{gaston2017three} Gaston, J., \& Cooper, S. (2017). To three or not to three: Improving human computation game onboarding with a three-star system. \textit{Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems}, 1519–1525. \url{https://doi.org/10.1145/3025453.3026053}
 
+\bibitem{jatnika2019word2vec} Jatnika, D., Bijaksana, M. A., \& Suryani, A. A. (2019). Word2Vec model analysis for semantic similarities in English words. \textit{Procedia Computer Science, 157}, 160–167. \url{https://doi.org/10.1016/j.procs.2019.08.153}
+
 \bibitem{karpicke2008critical} Karpicke, J. D., \& Roediger, H. L. (2008). The critical importance of retrieval for learning. \textit{Science, 319}(5865), 966–968. \url{https://doi.org/10.1126/science.1152408}
 
 \bibitem{klemm2012good} Klemm, W. R. (2012). What good is learning if you don't remember it? \textit{The Journal of Effective Teaching, 12}(1), 61–73.
 
+\bibitem{mikolov2013word} Mikolov, T., Chen, K., Corrado, G., \& Dean, J. (2013). Efficient estimation of word representations in vector space. \textit{arXiv preprint arXiv:1301.3781}.
+
 \bibitem{mishra2023behavioural} Mishra, M., \& Anthony, M. (2023). Behavioural intention and dependency on ChatGPT among college students: Scale development and validation. \textit{International Journal of Science and Research, 13}(4), 104–110. \url{https://doi.org/10.21275/SR2441155305}
 
 \bibitem{naim2020fundamental} Naim, M., Katkov, M., Romani, S., \& Tsodyks, M. (2020). Fundamental law of memory recall. \textit{Physical Review Letters, 124}(1), 018101. \url{https://doi.org/10.1103/PhysRevLett.124.018101}
+
+\bibitem{partl2010star} Partl, C., Plaschzug, P., Ladenhauf, D., \& Fernitz, G. (2010). Star plots: A literature survey. \textit{Technical Report, Institute of Computer Graphics and Algorithms, Vienna University of Technology}.
 
 \bibitem{rashid2006elearning} Rashid, S., \& Rigas, D. (2006). E-learning \& note-taking: A comparative study. \textit{Proceedings of the 4th International Conference on Computer Science and Information Technology}, 1–6.
 

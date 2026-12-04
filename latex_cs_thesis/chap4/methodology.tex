@@ -130,6 +130,18 @@ Unicode validation (6) examines text content for character validity and replaces
 }
 
 {\color{maroon}
+\subsubsection{Token Context Size Limitations}
+\label{subsubsec:token_context_limits}
+
+The BERT-base-uncased model utilized by Consol operates under a fixed maximum sequence length constraint of 512 tokens. This fundamental architectural limitation of BERT directly impacts the system's ability to process longer documents. When input text exceeds this token threshold, the tokenizer employs truncation strategies that limit analysis to the first 512 tokens, potentially discarding relevant semantic information in longer documents or extended notes.
+
+In Consol's practical context, this means that very long notes (typically exceeding 2,000--3,000 characters, depending on tokenization granularity and wordpiece segmentation) may be partially truncated during semantic analysis. When similarity scores are computed between truncated notes and full recollection attempts, the truncation introduces potential inconsistencies. A student's complete recall might not be truncated, while the original note is, or vice versa, creating asymmetric comparison conditions.
+
+For the study's 3-day evaluation period with typical student note lengths in biology and science courses, most notes remained within the 512-token constraint, mitigating this limitation in the current research context. However, this constraint would become more significant in applications involving lengthy textbooks, comprehensive lecture notes, or subject areas that naturally generate verbose content. Future implementations should explicitly communicate this limitation to users or implement note-fragmentation strategies that assess similarity across chunked content to better handle extended documents.
+
+}
+
+{\color{maroon}
 \section{Semantic Comparison}
 \label{sec:semantic_comparison}
 
@@ -193,7 +205,7 @@ Group C in the diagram represents the inference phase processing user input thro
 
 Input processing (13) receives two text inputs consisting of the reference note content and student recalled text, with input validation ensuring both texts contain meaningful content suitable for similarity assessment while handling various text formats and maintaining content integrity essential for accurate educational evaluation.
 
-The tokenization process encompasses multiple stages beginning with input preprocessing (14a) where text undergoes lowercase conversion, special character normalization, and whitespace standardization to ensure consistent token generation across diverse input formats. WordPiece tokenization (14b) applies subword segmentation splitting words into units that handle out-of-vocabulary terms while maintaining semantic coherence essential for educational content assessment.
+The tokenization process encompasses multiple stages beginning with input preprocessing (14a) where text undergoes lowercase conversion, special character normalization, and whitespace standardization to ensure consistent token generation across diverse input formats. WordPiece tokenization (14b) applies subword segmentation splitting words into units that handle out-of-vocabulary terms while maintaining semantic coherence essential for educational content assessment. Notably, the tokenization process automatically enforces a maximum sequence length constraint of 512 tokens, consistent with BERT's architectural specification. This constraint means texts longer than approximately 512 subword tokens are truncated during tokenization, which may result in loss of semantic information from the truncated portions during subsequent embedding generation.
 
 Sequence formatting (14c) applies special token insertion including [CLS] tokens for sentence representation and [SEP] tokens for sequence boundaries following BERT's expected input format for optimal model performance, while attention mask generation (14d) distinguishes actual tokens from padding tokens ensuring the model focuses computational resources on meaningful content during embedding generation.
 

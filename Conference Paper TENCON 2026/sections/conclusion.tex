@@ -1,0 +1,21 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+This preliminary study investigates the feasibility of applying SimCSE-based semantic similarity to automated assessment of student notes in an adaptive learning environment. Our pilot evaluation with n=5 for accuracy and n=7 for usability provides initial evidence that semantic similarity mechanisms can produce scores correlating with expert evaluation and that resulting user interfaces can achieve acceptable usability metrics.
+
+However, this small-scale pilot explicitly does not validate the approach at scale. Rather, it demonstrates feasibility and identifies critical design considerations for larger investigations, particularly regarding:
+\begin{itemize}
+    \item The importance of transparency and explainability in score presentation
+    \item Token context constraints in BERT-based models and their implications for verbose input
+    \item The significant variation in user preferences and technical readiness affecting system acceptance
+\end{itemize}
+
+Future work should pursue:
+\begin{enumerate}
+    \item \textbf{Scaled evaluation}: Larger longitudinal studies with diverse participants across multiple institutions to validate generalizability
+    \item \textbf{Alternative architectures}: Investigation of models supporting longer input sequences or multi-segment approaches to mitigate truncation
+    \item \textbf{Explainability mechanisms}: Integration of explanation components showing which concepts drove scoring decisions
+    \item \textbf{Pedagogical integration}: Empirical investigation of whether semantic similarity scores improve learning outcomes compared to control conditions
+\end{enumerate}
+
+Semantic similarity represents a promising direction for adaptive educational technology, but moving from preliminary feasibility to robust deployment requires careful validation at scale and thoughtful incorporation of learner feedback.

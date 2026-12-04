@@ -1,0 +1,97 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+% Template version: IEEE Conference Template 062824
+% For TENCON 2026 submission
+% Conference: IEEE 2026 21st International Conference on Industrial Technology (TENCON 2026)
+% Conference ID: 69637X
+% Max Pages: 5 pages (including references)
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Bibliography setup
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+%===============================================
+% TITLE AND AUTHOR INFORMATION
+%===============================================
+\title{Semantic Similarity for Adaptive Educational Assessment:\\
+A Preliminary Evaluation of SimCSE-Based Note Scoring}
+
+\author{\IEEEauthorblockN{George Christopher C. Daguman and Dante D. Dinawanao}
+\IEEEauthorblockA{\textit{Department of Computer Science} \\
+\textit{Mindanao State University - Iligan Institute of Technology}\\
+Iligan City, Philippines \\
+\{georgechristopher.daguman, dante.dinawanao\}@g.msuiit.edu.ph}
+}
+
+\maketitle
+
+%===============================================
+% ABSTRACT
+%===============================================
+\begin{abstract}
+Automated assessment of student-generated notes at scale demands effective machine learning solutions, yet existing semantic similarity approaches overlook critical real-world constraints. BERT-based models, widely used for semantic scoring, impose a 512-token maximum input length constraint that threatens practical deployment in educational settings where student writing often exceeds this boundary. This pilot study is the first to empirically characterize the impact of token context constraints on semantic note assessment in an adaptive learning environment. We developed Consol, a web-based educational platform that integrates SimCSE (Simple Contrastive Learning of Sentence Embeddings) with BERT-base-uncased to provide automated semantic similarity scoring of student-generated notes. Two complementary evaluation studies were conducted: (1) Scoring Accuracy Validation with n=5 junior-to-senior high school students over a three-day protocol with five biology/science topics, totaling 75 assessment instances; and (2) Usability Evaluation with n=7 diverse participants (high school, college, working professionals) completing System Usability Scale assessment. Results for accuracy validation yielded a mean absolute deviation of 9.54 points from teacher baseline assessments (SD: 5.07, $p<0.001$, Cohen's d=1.24), demonstrating strong alignment. Notably, SimCSE showed zero-variance consistency when re-scoring identical notes, eliminating human scorer variability. Usability evaluation yielded a System Usability Score of 87.5 (SD: 8.1, range: 78-96), indicating excellent user acceptance exceeding the 85-point excellence threshold. Critical finding: 8\% of student notes exceeded BERT's token limit, with the truncated note scoring substantially below the same participant's other notes, confirming token constraints as a practical deployment barrier. Qualitative feedback showed 100\% participant appreciation for immediate semantic feedback, with 85.7\% indicating adoption intent. Future work could explore mitigation strategies including hierarchical section-level scoring, alternative models supporting longer sequences (Longformer), and user guidance for note conciseness. These pilot findings demonstrate that semantic similarity mechanisms are viable for educational assessment while highlighting token constraints as a priority for future research and system design.
+\end{abstract}
+
+\begin{IEEEkeywords}
+semantic similarity, BERT, educational assessment, adaptive learning, note-taking
+\end{IEEEkeywords}
+
+%===============================================
+% INTRODUCTION
+%===============================================
+\input{sections/introduction}
+
+%===============================================
+% RELATED WORK
+%===============================================
+\input{sections/related_work}
+
+%===============================================
+% METHODOLOGY
+%===============================================
+\input{sections/methodology}
+
+%===============================================
+% EVALUATION DESIGN
+%===============================================
+\input{sections/evaluation}
+
+%===============================================
+% RESULTS
+%===============================================
+\input{sections/results}
+
+%===============================================
+% DISCUSSION AND LIMITATIONS
+%===============================================
+\input{sections/discussion}
+
+%===============================================
+% CONCLUSION
+%===============================================
+\input{sections/conclusion}
+
+%===============================================
+% ACKNOWLEDGEMENTS
+%===============================================
+\input{sections/acknowledgements}
+
+%===============================================
+% REFERENCES
+%===============================================
+% CRITICAL: Use IEEE style bibliography with numeric citations [1], [2], etc.
+\bibliographystyle{IEEEtran}
+\bibliography{tencon2026}
+
+\end{document}

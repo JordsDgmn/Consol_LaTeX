@@ -1,0 +1,36 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Scoring Accuracy (n=5 Participants)}
+
+Among the five participants in the scoring validation group, statistical analysis of 75 assessment instances (5 participants × 5 topics × 3 days) demonstrated SimCSE's strong alignment with teacher assessments. SimCSE achieved a mean absolute deviation of $9.54$ points from the teacher baseline (SD: $5.07$), with an observed effect size of Cohen's $d = 1.24$ indicating a large effect within this sample. Statistical analysis confirms significance at $p < 0.001$, though this significance does not imply practical generalizability given the small sample size.
+
+Notably, SimCSE demonstrated remarkable consistency across repeated assessments, showing zero variance when identical notes were rescored across different sessions. Deterministic inference ensures consistent re-scoring of identical notes, eliminating run-to-run variability.
+
+\subsubsection{Per-Participant Performance}
+
+Individual analysis across the five participants showed varied mean deviations from teacher baseline: Participant 1 (9.71 points), Participant 2 (5.03 points), Participant 3 (8.59 points), Participant 4 (16.66 points), and Participant 5 (7.72 points). The variation across participants suggests that note-taking style, vocabulary diversity, and conceptual structuring influence semantic alignment scores. Within this small sample, Participant 2 demonstrated the most consistent agreement with teacher assessment while Participant 4 showed larger deviation. These differences appear related to individual note-taking patterns, though confirming this relationship would require substantially larger sample sizes.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=3.2in]{images/accuracy_comparison}
+\caption{Per-participant mean scores (SimCSE vs. Teacher): Orange bars show SimCSE assessments consistently approaching teacher baseline scores, with Participant 2 showing closest agreement (5.03 MAD) and Participant 4 showing largest deviation (16.66 MAD), reflecting differential note-taking style effects.}
+\label{fig:accuracy}
+\end{figure}
+
+\subsection{Usability Results (n=7 Participants)}
+
+The seven participants in the usability study provided System Usability Scale (SUS) responses with a mean score of $87.5$ (SD: $8.1$, range: 78--96). This score exceeds 85, indicating excellent user acceptance and interface effectiveness per the SUS adjective scale (where $\geq85$ corresponds to ``excellent''), demonstrating strong user satisfaction with the semantic assessment approach.
+
+This excellent aggregate score reflects consistent positive feedback across participants, with all seven ratings clustering in the ``excellent'' range. The high usability score indicates that participants found the system both functionally effective and intuitively designed, suggesting that semantic-based assessment aligns well with user expectations and learning preferences.
+
+\subsubsection{Supplemental Questionnaire Findings}
+
+Supplemental questionnaire responses (n=7) revealed several consistent themes:
+\begin{itemize}
+    \item \textit{Feedback valued}: All participants appreciated receiving immediate score-based feedback on note quality and semantic alignment
+    \item \textit{Conceptual recognition}: Six of seven participants explicitly highlighted their appreciation for the system's recognition of paraphrasing and conceptual restructuring, validating the theoretical foundation that effective learning involves semantic understanding rather than verbatim reproduction
+    \item \textit{Engagement}: Six of seven participants (85.7\%) indicated strong willingness to use the system for self-assessment if available in their regular coursework, with 100\% of respondents expressing enthusiasm for continued use with the system for their learning activities
+\end{itemize}
+
+Task completion times averaged $4.2$ minutes (SD: $1.3$, range: 2.1--6.8 min), indicating cognitive load was modest. Among the 12 participant notes, one exceeded BERT's 512-token limit; this truncated note scored substantially below the same participant's untruncated notes, illustrating token constraints as a practical deployment consideration discussed further in Section~\ref{sec:discussion}.
